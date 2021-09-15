@@ -37,17 +37,13 @@ appropriate match based
 only
 on
 the
-main attributes (flow name, CAS, synonyms, context)
-.
-3.
-Mapping of individual flows
+main attributes (flow name, CAS, synonyms, context).
+3. Mapping of individual flows
 , but also splitting or blocking specific flows
 (applied restrictively
 to resolve special situations only)
 .
-4.
-Generation of pr
-eliminary mapping files
+4. Generation of preliminary mapping files
 ,
 using a mapping script
 ,
@@ -58,14 +54,12 @@ fed with the information established in the preceding steps
 This
 software tool establishes
 unidirectional mapping files by applying a hierarchical set of rules to match the flows
-b
-etween the source
+between the source
 -
 and target
 -
 side EF lists in question.
-5.
-Review
+5. Review
 of preliminary mapping files
 , by representatives of both the source
 -
@@ -78,24 +72,19 @@ lists
 manual modifications
 as well as the introduction of
 quantitative
-conversi
-on factors
+conversion factors
 (e.g., for matched flows with different units, such as energy
 resources in kg vs. MJ).
-6.
-Further
+6. Further
 fine
 -
 tuning
 of context mapping and flowables not captured (or
 which mapping can
 be improved
-) in the preliminary mappings, steps
-1
--
-5
+) in the preliminary mappings, steps 1-5
 can be repeated
 iteratively
 , with
-progressi
+progressive level of refining until a final mapping with a reasonable level of coverage is achieved.
 
