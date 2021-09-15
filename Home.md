@@ -1,4 +1,4 @@
-# Welcome to the GLAD-ElementaryFlowResources wiki!
+# Welcome to the GLAD-Elementary Flow Resources wiki!
 
 The
 Global LCA Data Access (GLAD) network is a platform, established under the Life Cycle Initiative
