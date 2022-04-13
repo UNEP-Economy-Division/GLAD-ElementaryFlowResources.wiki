@@ -4,7 +4,7 @@ The following are  project deliverables, which  provide the foundation to improv
 
 0. Transfer elementary flow (EF) list to common GLAD EF mapping format. Formatted EF lists can be found [here](https://github.com/UNEP-Economy-Division/GLAD-ElementaryFlowResources/tree/master/flowlists).
 
-1. Context mapping, to determine the corresponding (as 'default' match and acceptable proxies, the latter hierarchically ordered by proximity level) between environmental compartments and sub-compartments across the EF lists, can be found [here]
+1. Context mapping, to determine the corresponding (as 'default' match and acceptable proxies, the latter hierarchically ordered by proximity level) between environmental compartments and sub-compartments across the EF lists, can be found [here](https://github.com/UNEP-Economy-Division/GLAD-ElementaryFlowResources/tree/master/mapping/contexts).
 
 2. Mapping of‘flowables’, by considering the flow name and the rest of the flow attributes without the environmental compartments. This is mainly applied to flowables associated with some type of ambiguity that might prevent the mapping script from finding an appropriate match based only on the main attributes (flow name, CAS, synonyms, context).
 
