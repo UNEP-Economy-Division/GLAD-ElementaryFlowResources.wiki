@@ -3,8 +3,7 @@
 The GLAD Elementary Flow Working Group recognizes the following individuals for their contributions to the creation of the mapping files.
 
 
-Antonio Valente <sup>1<sub>,
-Carl Vadenbo<sup>2,
+Antonio Valente <sup>1</sup>, Carl Vadenbo<sup>2</sup>,
 Simone Fazio^2, Koichi Shoatake^3, Ashley Edelen^4, Thomas Sonderegger^2, Selim Karkour^3, Edward Diaconu^1, Wesley W. Ingwersen^5
 
 ^1 European Commission, JRC, DIrectorate D - Sustainable Resources, 2127 Ispra (VA), Italy
