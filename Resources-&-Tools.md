@@ -31,7 +31,7 @@ These exemptions to the contexts patterns can be corrected by adding them to a N
 The following sources are provided for users to better understand the process and workflow of the GLAD Nomenclature Working Group.
 
 ### Known issues Report
-The known issues report was created by the GLAD Nomenclature Working Group to support the mapping files and increase transparency around the mapping. The report details issues that the Nomenclature WG came across during mapping. The known issues report describes the decisions made by the Nomenclature WG, when addressing a known issue. However, the Nomenclature WG acknowledges that users may wish to solve these issues differently and therefore the report is only describing the methodology used and NOT providing users with instructions on how such issues should be handled.
+The known issues report was created by the GLAD Nomenclature Working Group to support the mapping files and increase transparency around the mapping. The report details issues that the Nomenclature WG came across during mapping. The known issues report describes the decisions made by the Nomenclature WG, when addressing a known issue. However, the Nomenclature WG acknowledges that users may wish to solve these issues differently and therefore the report is only describing the methodology used and NOT providing users with instructions on how such issues should be handled. At this time the Nomenclature WG DOES NOT provide guidance on handling mapping issues.
 
 ### Scientific Publications
 The following are links to scientific publications associated with the GLAD Nomenclature Working Group.
