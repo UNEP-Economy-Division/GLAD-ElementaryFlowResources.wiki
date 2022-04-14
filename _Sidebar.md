@@ -3,5 +3,6 @@
 [GLAD WG Deliverables](Deliverables)
 
 [Resources](Resources)
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping Tips](Mapping Tips)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Supporting External Documentation)(External Documentation)
 [Contributors](People)
