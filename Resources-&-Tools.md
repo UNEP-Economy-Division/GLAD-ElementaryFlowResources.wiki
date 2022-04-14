@@ -7,6 +7,7 @@ The following section describes different tools and resources to use to improve 
 
 ### Adding CAS Numbers
 
+The working group decided to utilize CAS numbers to assist in the automated mapping process. Some sources updated source flow lists to include CAS numbers. For this purpose, the publicly available database PubChem was used as a source for CAS Numbers. The following API was used to extract the CAS numbers from PubChem.
 
 
 ### Using a Name_Name matching file
@@ -21,17 +22,25 @@ Examples:
 
 A. As in the figure above, the FEDEFL uses the context/compartment 'resource/air'  and 'resource/water' to describe gases and liquids extracted from beneath the earth's surface. No other source uses this convention and other sources consistently use 'resource/ground' or another similar context. The automatic mapping tool will map 'resource/ground' from ecoinvent, IDEA and ILCD to 'resource/ground' in the FEDEFL. However, this is incorrect and the flow 'natural gas' in FEDEFL does not exist with a context 'resource/ground'. Therefore, this exemption requires a Name_Name mapping to override the automatic mapping.  
 
-B. Inconsistent contexts across sources happens between IDEA and ecoinvent in the context/compartment for helium extracted from the earth. Ecoinvent uses the context 'resource/ground', while IDEA uses 'resource/air'. 
+B. Inconsistent contexts across sources occur between IDEA and ecoinvent in the context/compartment for helium extracted from the earth. Ecoinvent uses the context 'resource/ground', while IDEA uses 'resource/air'. 
 
-These exemptions to the contexts patterns can be corrected by adding them to a Name_Name file. 
+These exemptions to the contexts patterns can be corrected by adding them to a Name_Name file. Users can download the Name_Name file template. 
 
-2. The units between sources do not map consistently.
 
 ## Supporting External Documentation
+The following sources are provided for users to better understand the process and workflow of the GLAD Nomenclature Working Group.
 
 ### Known issues Report
+The known issues report was created by the GLAD Nomenclature Working Group to support the mapping files and increase transparency around the mapping. The report details issues that the Nomenclature WG came across during mapping. The known issues report describes the decisions made by the Nomenclature WG, when addressing a known issue. However, the Nomenclature WG acknowledges that users may wish to solve these issues differently and therefore the report is only describing the methodology used and NOT providing users with instructions on how such issues should be handled.
 
 ### Scientific Publications
+The following are links to scientific publications associated with the GLAD Nomenclature Working Group.
+
+#### Journal article
+The WG is in the process of submitting a journal article to the International Journal of Life Cycle Assessment. Upon acceptance, a link will be provided.
+
+#### SETAC Europe Presentation
+The WG is in the process of submitting a presentation on the mapping files to the SETAC Europe conference. Upon acceptance and presentation, the presentation will be added for users to reference.
 
 
 
