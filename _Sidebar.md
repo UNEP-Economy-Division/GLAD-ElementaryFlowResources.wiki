@@ -1,3 +1,3 @@
 # [Wiki Home](Home)
-## [GLAD WG Deliverables](Deliverables}
-## [
+
+[GLAD WG Deliverables](Deliverables}
