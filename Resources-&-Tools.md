@@ -42,5 +42,7 @@ The WG is in the process of submitting a journal article to the International Jo
 #### SETAC Europe Presentation
 The WG is in the process of submitting a presentation on the mapping files to the SETAC Europe conference. Upon acceptance and presentation, the presentation will be added for users to reference.
 
+## Tools
 
+The GLAD Mapper is an ad-hoc tool developed to assist in the creation of mapping files. Two main types of matches are performed by the tool, i) “automatic matches” executed by using the pieces of information of CAS number, flowable name, list of synonyms, secondary CAS as reported in the source and target flow lists) and ii) “manual matches” executed by interpreting the instructions as reported in the “mapping criteria” file. 
 
