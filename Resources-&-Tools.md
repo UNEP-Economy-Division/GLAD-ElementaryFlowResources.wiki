@@ -11,7 +11,7 @@ The working group decided to utilize CAS numbers to assist in the automated mapp
 
 
 ### Using a Name_Name matching file
-The GLAD Nomenclature WG developed the JRC mapping tool to map files based on flowable names and flow contexts. Flowable names and flow contexts are mapped separately. Examples of flow context mapping files can be found [here](https://github.com/UNEP-Economy-Division/GLAD-ElementaryFlowResources/tree/master/mapping/contexts). Users can make exceptions to established patterns using a Name_Name file. This file overrides the automatic matching. The following are examples of when the use of a Name_Name file is necessary:
+The GLAD Nomenclature WG developed the JRC mapping tool to map files based on flowable names and flow contexts. Flowable names and flow contexts are mapped separately. Users can make exceptions to established patterns using a Name_Name file. This file overrides the automatic matching. The following are examples of when the use of a Name_Name file is necessary:
 
 1. When the contexts between sources do not map consistently. 
 
