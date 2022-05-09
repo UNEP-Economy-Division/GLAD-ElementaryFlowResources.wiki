@@ -15,7 +15,7 @@ The GLAD Nomenclature WG developed the JRC mapping tool to map files based on fl
 
 1. When the contexts between sources do not map consistently. 
 
-![Inconsistent contexts between sources](https://github.com/UNEP-Economy-Division/GLAD-ElementaryFlowResources/blob/master/wiki/assets/Context_Name_Name.png)
+
 
 
 Examples: 
